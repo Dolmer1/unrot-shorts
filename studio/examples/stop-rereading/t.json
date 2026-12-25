@@ -1,0 +1,89 @@
+{
+"lines": [
+{
+"sc": 1,
+"s": 0.05,
+"e": 2.14025,
+"cap": "Before you reread that page, look at this:"
+},
+{
+"sc": 1,
+"s": 2.26025,
+"e": 4.579583333333334,
+"cap": "40% remembered versus 61%."
+},
+{
+"sc": 1,
+"s": 4.679583333333333,
+"e": 5.108041666666667,
+"cap": "Why?"
+},
+{
+"sc": 2,
+"s": 5.4580416666666665,
+"e": 7.5885,
+"cap": "Researchers gave two groups the same page."
+},
+{
+"sc": 2,
+"s": 7.7684999999999995,
+"e": 9.215416666666666,
+"cap": "One studied it four times."
+},
+{
+"sc": 2,
+"s": 9.395416666666666,
+"e": 13.350541666666665,
+"cap": "The other studied it once, then wrote down what they remembered, three times."
+},
+{
+"sc": 3,
+"s": 13.700541666666666,
+"e": 15.944041666666667,
+"cap": "Five minutes later, the rereaders were ahead."
+},
+{
+"sc": 4,
+"s": 16.344041666666666,
+"e": 18.668041666666667,
+"cap": "But a week later, they remembered 40%."
+},
+{
+"sc": 4,
+"s": 18.868041666666667,
+"e": 20.386125,
+"cap": "The other group? 61%."
+},
+{
+"sc": 5,
+"s": 20.836125,
+"e": 23.910708333333332,
+"cap": "Rereading feels like learning, because the words look familiar."
+},
+{
+"sc": 5,
+"s": 24.11070833333333,
+"e": 26.73833333333333,
+"cap": "Pulling them out of your own head is what makes them stick."
+},
+{
+"sc": 6,
+"s": 27.138333333333332,
+"e": 29.960416666666667,
+"cap": "So close the page, and say what you just learned out loud."
+},
+{
+"sc": 7,
+"s": 30.360416666666666,
+"e": 32.183625,
+"cap": "Try it now. What were the two numbers?"
+},
+{
+"sc": 7,
+"s": 33.483624999999996,
+"e": 34.943749999999994,
+"cap": "If you're not sure, watch again."
+}
+],
+"dur": 35.193749999999994
+}
