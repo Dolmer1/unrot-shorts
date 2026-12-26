@@ -7,11 +7,11 @@ Steps for the scheduled runs. The owner's instructions in the scheduled task com
 - Follow the `unrot-youtube-shorts` skill: five hooks, scored; title checked. Never bend a fact to raise a score.
 - Every factual claim needs a source that was opened and read this run, preferably the study itself. Link it in the description. Match the wording to what the source shows. No medical, political or news topics.
 - No copyrighted characters, footage, lyrics or real people's likenesses.
-- No repeats: read the Videos tab first. Across a batch, use at least four different formats (for example comparison, myth test, puzzle, story, demonstration, step by step) and at least four hook types. Build new scenes for each video; reuse only the mascot, colours, caption style and helper functions.
+- No repeats: read the Videos tab first. Across a batch, use at least four different formats (for example comparison, myth test, puzzle, story, demonstration, step by step) and at least four hook types. Build new scenes for each video; reuse only the characters, helper functions and the look in `STYLE.md`.
 - Fewer good Shorts beat seven weak ones. Skip an idea that cannot be verified.
 
 ## Making one
-1. Copy the closest folder in `studio/examples/`, rewrite the script in `voice.py`, scenes in `draw.py` and cues in `sound.py`.
+1. Read `studio/STYLE.md` and follow it for every new Short and remake. Copy `studio/examples/you-vs-your-bro/`, replace its `draw.html` with `studio/template/draw.html`, then rewrite the script in `voice.py`, the scenes in `draw.html` and the cues in `sound.py`. The colours in `studio/examples/` are the old look.
 2. Draw stills at every scene and look at them. Fix overlaps, text outside x 60-960, and anything below y 1560 (covered by YouTube's buttons).
 3. Render, mix to -14 LUFS, check 1080x1920, duration, and that audio is present. Look at stills from the finished file.
 4. Save as `videos/YYYY-MM-DD-short-title.mp4` (planned post date) and the code in `studio/examples/short-title/`. Commit and push to main.
