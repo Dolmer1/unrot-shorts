@@ -11,7 +11,7 @@ Steps for the scheduled runs. The owner's instructions in the scheduled task com
 - Fewer good Shorts beat seven weak ones. Skip an idea that cannot be verified.
 
 ## Making one
-1. Read `studio/STYLE.md` and follow it for every new Short and remake. Copy `studio/examples/you-vs-your-bro/`, replace its `draw.html` with `studio/template/draw.html`, then rewrite the script in `voice.py`, the scenes in `draw.html` and the cues in `sound.py`. The colours in `studio/examples/` are the old look.
+1. Read `studio/STYLE.md` and follow it for every new Short and remake. Use the shared engine in `studio/kit/` (see its README): write a new `script.json` and `scenes.js` in `studio/examples/short-title/`. The colours in the first two examples are the old look.
 2. Draw stills at every scene and look at them. Fix overlaps, text outside x 60-960, and anything below y 1560 (covered by YouTube's buttons).
 3. Render, mix to -14 LUFS, check 1080x1920, duration, and that audio is present. Look at stills from the finished file.
 4. Save as `videos/YYYY-MM-DD-short-title.mp4` (planned post date) and the code in `studio/examples/short-title/`. Commit and push to main.

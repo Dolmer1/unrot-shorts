@@ -1,0 +1,83 @@
+{
+"lines": [
+{
+"sc": 0,
+"s": 0.05,
+"e": 1.126,
+"cap": "Quick: what day is it?"
+},
+{
+"sc": 0,
+"s": 1.276,
+"e": 2.164,
+"cap": "No checking."
+},
+{
+"sc": 1,
+"s": 2.564,
+"e": 4.356,
+"cap": "If you had to think, you're not alone."
+},
+{
+"sc": 1,
+"s": 4.606,
+"e": 8.277,
+"cap": "Researchers asked over a thousand people what day it felt like."
+},
+{
+"sc": 2,
+"s": 8.577,
+"e": 11.716,
+"cap": "In a normal week, 38% named the wrong day."
+},
+{
+"sc": 2,
+"s": 12.016,
+"e": 15.105,
+"cap": "In a week with a Monday holiday? 52%."
+},
+{
+"sc": 3,
+"s": 15.505,
+"e": 18.165,
+"cap": "And most of those people felt one day behind."
+},
+{
+"sc": 4,
+"s": 18.565,
+"e": 22.429,
+"cap": "The researchers' idea: work and weekends are the calendar in your head."
+},
+{
+"sc": 4,
+"s": 22.679,
+"e": 25.566,
+"cap": "Take away the routine, and the labels fall off."
+},
+{
+"sc": 5,
+"s": 25.966,
+"e": 28.355,
+"cap": "So this week, give each day its own thing."
+},
+{
+"sc": 5,
+"s": 28.555,
+"e": 30.379,
+"cap": "Movie Monday. Walk Wednesday."
+},
+{
+"sc": 6,
+"s": 30.779,
+"e": 31.883,
+"cap": "Now, what day is it?"
+},
+{
+"sc": 6,
+"s": 32.083,
+"e": 33.678,
+"cap": "Answer first. Then check."
+}
+],
+"dur": 34.178
+}

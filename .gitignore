@@ -1,0 +1,4 @@
+*.wav
+sheet.jpg
+s_*.jpg
+/studio/examples/*/*.mp4
