@@ -1,0 +1,59 @@
+{
+"lines": [
+{
+"sc": 0,
+"s": 0.05,
+"e": 1.858,
+"cap": "Before you scroll, draw a bicycle."
+},
+{
+"sc": 0,
+"s": 2.008,
+"e": 3.307,
+"cap": "Where does the chain go?"
+},
+{
+"sc": 1,
+"s": 3.607,
+"e": 4.849,
+"cap": "Is it A, B, or C?"
+},
+{
+"sc": 2,
+"s": 7.449,
+"e": 11.245,
+"cap": "If you looped it around both wheels, you've built a bike that can't steer."
+},
+{
+"sc": 3,
+"s": 11.645,
+"e": 17.28,
+"cap": "In one study, people who don't cycle had to draw one. 44% got the chain wrong."
+},
+{
+"sc": 4,
+"s": 17.58,
+"e": 20.597,
+"cap": "The answer is B. From the pedals to the back wheel."
+},
+{
+"sc": 5,
+"s": 20.997,
+"e": 24.905,
+"cap": "A hint about how bikes work didn't help. Looking at a real bike did."
+},
+{
+"sc": 6,
+"s": 25.305,
+"e": 28.798,
+"cap": "Seeing something every day isn't the same as understanding it."
+},
+{
+"sc": 7,
+"s": 29.198,
+"e": 32.263,
+"cap": "Next one: how does a zipper work? Explain it out loud."
+}
+],
+"dur": 32.863
+}

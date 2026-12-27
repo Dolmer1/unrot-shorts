@@ -1,0 +1,12 @@
+{"music":{"bpm":122,"key":0,"prog":2,"style":"drive","seed":55,"drop":3},
+"lines":[
+{"sc":0,"say":"Before you scroll, draw a bicycle.","gap":0.15},
+{"sc":0,"say":"Where does the chain go?","gap":0.3},
+{"sc":1,"say":"Is it A, B, or C?","gap":2.6},
+{"sc":2,"say":"If you looped it around both wheels, you've built a bike that can't steer.","gap":0.4},
+{"sc":3,"say":"In one study, people who don't cycle had to draw one. Forty-four percent got the chain wrong.","cap":"In one study, people who don't cycle had to draw one. 44% got the chain wrong.","gap":0.3},
+{"sc":4,"say":"The answer is B. From the pedals, to the back wheel.","cap":"The answer is B. From the pedals to the back wheel.","gap":0.4},
+{"sc":5,"say":"A hint about how bikes work didn't help. Looking at a real bike did.","gap":0.4},
+{"sc":6,"say":"Seeing something every day isn't the same as understanding it.","gap":0.4},
+{"sc":7,"say":"Next one: how does a zipper work? Explain it out loud.","gap":0.6}],
+"cues":[[0,0.1,"scribble"],[0,"draw","scribble",1.4],[1,"chain","pop"],[2,"A,","pop"],[2,"B,","pop2"],[2,"C?","pop3"],[2,1.8,"tick"],[2,2.4,"tick"],[2,3.0,"tick"],[2,3.6,"tick"],[3,"can't","buzz"],[4,"44%","boom",0.9],[4,"44%","ding",0.5],[5,"B.","ding",0.9],[6,"didn't","buzz",0.7],[6,"did.","ding",0.6],[7,"isn't","low"],[8,"zipper","scribble",1.5]]}

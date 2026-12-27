@@ -1,0 +1,14 @@
+{"music":{"bpm":108,"key":5,"prog":1,"style":"calm","seed":41},
+"lines":[
+{"sc":0,"say":"Are teenagers just lazy in the morning?","gap":0.2},
+{"sc":0,"say":"One city moved the school bell, and researchers checked.","gap":0.4},
+{"sc":1,"say":"In twenty sixteen, Seattle's high schools went from a seven fifty start, to eight forty-five.","cap":"In 2016, Seattle's high schools went from a 7:50 start to 8:45.","gap":0.4},
+{"sc":2,"say":"You'd expect teenagers to just stay up later, right?","gap":0.3},
+{"sc":2,"say":"So students wore activity trackers on their wrists, before and after.","gap":0.4},
+{"sc":3,"say":"Bedtimes barely moved. They slept in instead.","gap":0.25},
+{"sc":3,"say":"Thirty-four more minutes, on a typical school night.","cap":"34 more minutes, on a typical school night.","gap":0.45},
+{"sc":4,"say":"Why? Puberty shifts the body clock.","gap":0.25},
+{"sc":4,"say":"One of the researchers said: asking a teenager to be alert at seven thirty is like asking an adult at five thirty.","cap":"One of the researchers said: asking a teenager to be alert at 7:30 is like asking an adult at 5:30.","gap":0.45},
+{"sc":5,"say":"So, not lazy. Just running on a different clock.","gap":0.4},
+{"sc":6,"say":"What time did your school start? And was it too early?","gap":0.6}],
+"cues":[[0,0.0,"bell",0.8],[1,"moved","whoosh"],[1,"bell,","bell",0.6],[2,"7:50","pop"],[2,"8:45.","bell",0.6],[3,"later,","low"],[4,"trackers","pop"],[5,"barely","pop"],[5,"slept","pop2"],[6,"34","boom",0.8],[6,"34","ding",0.6],[8,"7:30","pop"],[8,"5:30.","buzz",0.6],[9,"not","ding",0.6],[10,0.0,"bell",0.6]]}
