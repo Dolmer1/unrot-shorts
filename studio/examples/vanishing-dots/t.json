@@ -1,0 +1,65 @@
+{
+"lines": [
+{
+"sc": 0,
+"s": 0.05,
+"e": 1.214,
+"cap": "Stare at the middle dot."
+},
+{
+"sc": 0,
+"s": 1.464,
+"e": 5.62,
+"cap": "The three dots around it never change, but you're about to stop seeing them."
+},
+{
+"sc": 1,
+"s": 6.22,
+"e": 7.066,
+"cap": ""
+},
+{
+"sc": 1,
+"s": 11.666,
+"e": 12.684,
+"cap": ""
+},
+{
+"sc": 1,
+"s": 16.684,
+"e": 17.51,
+"cap": ""
+},
+{
+"sc": 2,
+"s": 20.31,
+"e": 22.558,
+"cap": "Now look straight at them. They never left."
+},
+{
+"sc": 3,
+"s": 23.008,
+"e": 28.362,
+"cap": "It's called motion-induced blindness, reported in the journal Nature in 2001."
+},
+{
+"sc": 4,
+"s": 28.762,
+"e": 34.891,
+"cap": "Scientists still debate why. One idea: the movement and the dots compete, and the dots lose."
+},
+{
+"sc": 5,
+"s": 35.291,
+"e": 38.001,
+"cap": "Missed it? Try again, eyes locked on the middle."
+},
+{
+"sc": 5,
+"s": 38.301,
+"e": 39.84,
+"cap": "How many dots did you lose?"
+}
+],
+"dur": 40.44
+}

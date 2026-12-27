@@ -1,5 +1,53 @@
 [
  {
+  "replaces_video_id": "mBDJtFPxv2Y",
+  "idea_row_starts": "Why nobody knows what day it is",
+  "title": "Quick: What Day Is It? 52% Got It Wrong",
+  "topic": "Time and routine",
+  "hook": "Quick: what day is it? No checking.",
+  "hook_type": "Challenge",
+  "hook_score": 34,
+  "length": 39,
+  "post_date": "28 Dec 2026",
+  "video_file": "https://raw.githubusercontent.com/Dolmer1/unrot-shorts/main/videos/2026-12-28-what-day-is-it-v2.mp4",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544878",
+  "description": "In a normal week, 38% of people in this survey named the wrong day. In a week with a Monday holiday it was 52%, and most of them felt a day behind.\n\nSource: Ellis, Wiseman & Jenkins (2015), \"Mental Representations of Weekdays\", PLOS ONE\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4544878\nVolunteer online survey of 1,115 people around a May bank holiday, not Christmas itself.\n\nWhat day did you think it was? Say it before you check.\n\nThe voice in this video is AI-generated.\n\n#psychology #brain #learning",
+  "tags": [
+   "psychology",
+   "brain",
+   "learning",
+   "days of the week",
+   "holiday week",
+   "unrot your brain"
+  ],
+  "instagram_caption": "Quick: what day is it? No checking. 👀\n\nIn a normal week, 38% of people in one survey named the wrong day.\nIn a week with a Monday holiday, it was 52%, and most of them felt a day behind.\nSo give each day its own thing. Movie Monday. Walk Wednesday.\n\nWhat day did you think it was? 👇\n\nSource: Ellis, Wiseman & Jenkins (2015), PLOS ONE\nVoice is AI-generated.\n\n#psychology #brainfacts #holidayweek #unrotyourbrain",
+  "script": "Quick: what day is it? No checking. If you had to think, you're not alone. Researchers asked over a thousand people what day it felt like. In a normal week, 38% named the wrong day. In a week with a Monday holiday? 52%. And most of those people felt one day behind. The researchers' idea: work and weekends are the calendar in your head. Take away the routine, and the labels fall off. So this week, give each day its own thing. Movie Monday. Walk Wednesday. Now, what day is it? Answer first. Then check."
+ },
+ {
+  "replaces_video_id": "4R1Koy1XB-I",
+  "idea_row_starts": "Make a coloured ring vanish",
+  "title": "Can You Make These 3 Dots Vanish?",
+  "topic": "Vision and attention",
+  "hook": "Stare at the middle dot. The three dots around it never change, but you're about to stop seeing them.",
+  "hook_type": "The Impossible Claim",
+  "hook_score": 52,
+  "length": 40,
+  "post_date": "29 Dec 2026",
+  "video_file": "https://raw.githubusercontent.com/Dolmer1/unrot-shorts/main/videos/2026-12-29-vanishing-dots.mp4",
+  "source": "https://ideas.repec.org/a/nat/nature/v411y2001i6839d10.1038_35081073.html\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3962462/",
+  "description": "Keep your eyes on the middle dot. The three dots around it never change, but many people stop seeing them for a few seconds at a time. This is motion-induced blindness.\n\nSources:\nBonneh, Cooperman & Sagi (2001), \"Motion-induced blindness in normal observers\", Nature: https://ideas.repec.org/a/nat/nature/v411y2001i6839d10.1038_35081073.html\nBonneh et al. (2014), PLOS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC3962462/\nResearchers still debate why it happens.\n\nHow many dots did you lose?\n\nThe voice in this video is AI-generated.\n\n#opticalillusion #brain #learning",
+  "tags": [
+   "optical illusion",
+   "motion induced blindness",
+   "brain",
+   "vision",
+   "learning",
+   "unrot your brain"
+  ],
+  "instagram_caption": "Stare at the middle dot. Don't look away. 👁️\n\nThe three dots around it never change, but many people stop seeing them.\nIt's called motion-induced blindness, and scientists still debate why it happens.\nOne idea: the movement and the dots compete, and the dots lose.\n\nHow many dots did you lose? 👇\n\nSource: Bonneh, Cooperman & Sagi (2001), Nature\nVoice is AI-generated.\n\n#opticalillusion #brainfacts #vision #unrotyourbrain",
+  "script": "Stare at the middle dot. The three dots around it never change, but you're about to stop seeing them. Keep staring. Lost one yet? Don't chase it. Now look straight at them. They never left. It's called motion-induced blindness, reported in the journal Nature in 2001. Scientists still debate why. One idea: the movement and the dots compete, and the dots lose. Missed it? Try again, eyes locked on the middle. How many dots did you lose?"
+ },
+ {
   "idea_row_starts": "What taking photos does to your memory",
   "title": "Fireworks Tonight? What Photos Do to Your Memory",
   "topic": "Memory and attention",

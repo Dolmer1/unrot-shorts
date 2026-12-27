@@ -1,10 +1,13 @@
 const DAYS=['MON','TUE','WED','THU','FRI','SAT','SUN'],FULL=['MONDAY','TUESDAY','WEDNESDAY','THURSDAY','FRIDAY','SATURDAY','SUNDAY'];
 function cal(X,Y,s,t,spin){at(X,Y,s,Math.sin(t*3)*.02,()=>{box(-290,-190,580,420,44,'#fff');box(-290,-190,580,110,44,HI);box(-290,-120,580,40,0,HI);for(const d of[-150,150]){box(d-14,-230,28,80,14,VIO)}txt('TODAY IS',0,-134,54,'#fff');
  const f=(t*spin)%1,i=Math.floor(t*spin)%7;x.save();x.beginPath();x.rect(-290,-78,580,300);x.clip();for(const q of[0,1]){fit(FULL[(i+q)%7],0,75+(q-eo(f*1.6))*260,112,510,INK)}x.restore()})}
+// blank calendar page with a ring that empties while the viewer thinks
+function think(X,Y,s,t,left){at(X,Y,s,Math.sin(t*3)*.02,()=>{box(-290,-190,580,420,44,'#fff');box(-290,-190,580,110,44,HI);box(-290,-120,580,40,0,HI);for(const d of[-150,150])box(d-14,-230,28,80,14,VIO);txt('TODAY IS',0,-134,54,'#fff');
+ const k=cl(left);x.beginPath();x.arc(0,75,112,0,7);x.strokeStyle='#e6e7ec';x.lineWidth=24;x.stroke();if(k>0){x.beginPath();x.arc(0,75,112,-1.5708,-1.5708+6.2832*k);x.strokeStyle=HI;x.lineWidth=24;x.lineCap='round';x.stroke()}txt('?',0,75,130,INK)})}
 function strip(Y,k,f){DAYS.forEach((d,i)=>{const X=102+i*136;at(X,Y,pop(k[0],k[1]+i*.05),0,()=>f(d,i))})}
 function scene(i,t){const s=t-B[i];
-if(i==0){txt('WHAT DAY',510,330,150,TXT,'center',1+.02*hop(t));txt('IS IT?',510,480,150,HI,'center',1+.02*hop(t));cal(510,795,.92,t,5);floor();
- const no=t>st(1);ME(250,FL,1.05,t,{look:Math.sin(t*5),mood:'ok',arms:[[-30,-90],[60,-60]]});HE(780,FL,1.05,t,{look:no?-1:-.4,mood:no?'smug':'ok',arms:no?[[-90,-70+Math.sin(t*20)*20],[40,50]]:null});if(no)bubble(760,880,'no phones!',pop(t,st(1)),CORAL,INK,1,42)}
+if(i==0){txt('WHAT DAY',510,330,150,TXT,'center',1+.02*hop(t));txt('IS IT?',510,480,150,HI,'center',1+.02*hop(t));const th=en(1)+.05;if(t<th)cal(510,795,.92,t,5);else think(510,795,.92,t,1-(t-th)/3.3);floor();
+ const no=t>st(1);ME(250,FL,1.05,t,{look:Math.sin(t*5),mood:'ok',arms:[[-30,-90],[60,-60]]});HE(780,FL,1.05,t,{look:no?-1:-.4,mood:no?'smug':'ok',arms:no?[[-90,-70+Math.sin(t*20)*20],[40,50]]:null});if(no&&t<th)bubble(760,880,'no phones!',pop(t,st(1)),CORAL,INK,1,42)}
 else if(i==1){const a=st(3)-.05;
  if(t<a){txt("YOU'RE NOT",510,340,120,TXT,'center',pop(t,B[1],.2));txt('ALONE',510,480,170,HI,'center',pop(t,W(2,'alone')-.1));floor();for(let q=0;q<5;q++){const k=pop(t,B[1]+.2+q*.18);if(k>0)(q==2?ME:HE)(110+q*200,FL+(1-k)*300,q==2?1.15:.8,t,{look:q<2?1:q>2?-1:0,mood:q==2?'ok':'down',arms:[[-40,-70],[40,q==2?50:-70]]})}}
  else{const n=Math.round(1115*sl(t,W(3,'over'),.7));txt(n.toLocaleString('en-US'),510,340,200,HI,'center',t>W(3,'over')?1:0);txt('PEOPLE ASKED',510,490,80,TXT,'center',pop(t,W(3,'over')+.15));if(t<W(3,'over'))txt('RESEARCHERS ASKED',510,380,76,TXT,'center',pop(t,a));

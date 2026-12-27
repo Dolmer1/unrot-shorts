@@ -1,16 +1,184 @@
-{"music":{"bpm":112,"key":0,"prog":0,"style":"calm","seed":4},
-"lines":[
-{"sc":0,"say":"Quick: what day is it?","gap":0.15},
-{"sc":0,"say":"No checking.","gap":0.4},
-{"sc":1,"say":"If you had to think, you're not alone.","gap":0.25},
-{"sc":1,"say":"Researchers asked over a thousand people what day it felt like.","gap":0.3},
-{"sc":2,"say":"In a normal week, thirty-eight percent named the wrong day.","cap":"In a normal week, 38% named the wrong day.","gap":0.3},
-{"sc":2,"say":"In a week with a Monday holiday? Fifty-two percent.","cap":"In a week with a Monday holiday? 52%.","gap":0.4},
-{"sc":3,"say":"And most of those people felt one day behind.","gap":0.4},
-{"sc":4,"say":"The researchers' idea: work and weekends are the calendar in your head.","gap":0.25},
-{"sc":4,"say":"Take away the routine, and the labels fall off.","gap":0.4},
-{"sc":5,"say":"So this week, give each day its own thing.","gap":0.2},
-{"sc":5,"say":"Movie Monday. Walk Wednesday.","gap":0.4},
-{"sc":6,"say":"Now, what day is it?","gap":0.2},
-{"sc":6,"say":"Answer first. Then check.","gap":0.5}],
-"cues":[[0,"day","tick"],[0,0.15,"tick"],[0,0.4,"tick"],[1,0.05,"boom",0.7],[3,"over","pop"],[4,"38%","pop"],[5,"52%.","boom",0.8],[5,"52%.","ding",0.6],[6,"one","low"],[7,"work","pop"],[7,"weekends","pop2"],[8,"labels","buzz",0.7],[10,0.05,"pop"],[10,"Walk","pop2"],[12,0.05,"tick"],[12,"Then","ding",0.6]]}
+{
+ "music": {
+  "bpm": 112,
+  "key": 0,
+  "prog": 0,
+  "style": "calm",
+  "seed": 4
+ },
+ "lines": [
+  {
+   "sc": 0,
+   "say": "Quick: what day is it?",
+   "gap": 0.15
+  },
+  {
+   "sc": 0,
+   "say": "No checking.",
+   "gap": 4.0
+  },
+  {
+   "sc": 1,
+   "say": "If you had to think, you're not alone.",
+   "gap": 0.25
+  },
+  {
+   "sc": 1,
+   "say": "Researchers asked over a thousand people what day it felt like.",
+   "gap": 0.3
+  },
+  {
+   "sc": 2,
+   "say": "In a normal week, thirty-eight percent named the wrong day.",
+   "cap": "In a normal week, 38% named the wrong day.",
+   "gap": 0.3
+  },
+  {
+   "sc": 2,
+   "say": "In a week with a Monday holiday? Fifty-two percent.",
+   "cap": "In a week with a Monday holiday? 52%.",
+   "gap": 0.4
+  },
+  {
+   "sc": 3,
+   "say": "And most of those people felt one day behind.",
+   "gap": 0.4
+  },
+  {
+   "sc": 4,
+   "say": "The researchers' idea: work and weekends are the calendar in your head.",
+   "gap": 0.25
+  },
+  {
+   "sc": 4,
+   "say": "Take away the routine, and the labels fall off.",
+   "gap": 0.4
+  },
+  {
+   "sc": 5,
+   "say": "So this week, give each day its own thing.",
+   "gap": 0.2
+  },
+  {
+   "sc": 5,
+   "say": "Movie Monday. Walk Wednesday.",
+   "gap": 0.4
+  },
+  {
+   "sc": 6,
+   "say": "Now, what day is it?",
+   "gap": 1.6
+  },
+  {
+   "sc": 6,
+   "say": "Answer first. Then check.",
+   "gap": 0.5
+  }
+ ],
+ "cues": [
+  [
+   0,
+   0.15,
+   "tick"
+  ],
+  [
+   0,
+   0.4,
+   "tick"
+  ],
+  [
+   1,
+   1.25,
+   "tick",
+   1.6
+  ],
+  [
+   1,
+   2.25,
+   "tick",
+   1.6
+  ],
+  [
+   1,
+   3.25,
+   "tick",
+   1.6
+  ],
+  [
+   1,
+   4.25,
+   "ding",
+   0.6
+  ],
+  [
+   1,
+   0.05,
+   "boom",
+   0.7
+  ],
+  [
+   3,
+   "over",
+   "pop"
+  ],
+  [
+   4,
+   "38%",
+   "pop"
+  ],
+  [
+   5,
+   "52%.",
+   "boom",
+   0.8
+  ],
+  [
+   5,
+   "52%.",
+   "ding",
+   0.6
+  ],
+  [
+   6,
+   "one",
+   "low"
+  ],
+  [
+   7,
+   "work",
+   "pop"
+  ],
+  [
+   7,
+   "weekends",
+   "pop2"
+  ],
+  [
+   8,
+   "labels",
+   "buzz",
+   0.7
+  ],
+  [
+   10,
+   0.05,
+   "pop"
+  ],
+  [
+   10,
+   "Walk",
+   "pop2"
+  ],
+  [
+   12,
+   0.05,
+   "tick"
+  ],
+  [
+   12,
+   "Then",
+   "ding",
+   0.6
+  ]
+ ]
+}
