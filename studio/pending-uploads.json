@@ -24,28 +24,27 @@
   "script": "Quick: what day is it? No checking. If you had to think, you're not alone. Researchers asked over a thousand people what day it felt like. In a normal week, 38% named the wrong day. In a week with a Monday holiday? 52%. And most of those people felt one day behind. The researchers' idea: work and weekends are the calendar in your head. Take away the routine, and the labels fall off. So this week, give each day its own thing. Movie Monday. Walk Wednesday. Now, what day is it? Answer first. Then check."
  },
  {
-  "replaces_video_id": "4R1Koy1XB-I",
-  "idea_row_starts": "Make a coloured ring vanish",
-  "title": "Can You Make These 3 Dots Vanish?",
-  "topic": "Vision and attention",
-  "hook": "Stare at the middle dot. The three dots around it never change, but you're about to stop seeing them.",
-  "hook_type": "The Impossible Claim",
-  "hook_score": 52,
-  "length": 40,
+  "idea_row_starts": "Ask viewers to draw a bicycle from memory",
+  "title": "Can You Draw a Bicycle? 44% Got the Chain Wrong",
+  "topic": "Illusion of understanding",
+  "hook": "Before you scroll, draw a bicycle. Where does the chain go?",
+  "hook_type": "The Question",
+  "hook_score": 55,
+  "length": 33,
   "post_date": "29 Dec 2026",
-  "video_file": "https://raw.githubusercontent.com/Dolmer1/unrot-shorts/main/videos/2026-12-29-vanishing-dots.mp4",
-  "source": "https://ideas.repec.org/a/nat/nature/v411y2001i6839d10.1038_35081073.html\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3962462/",
-  "description": "Keep your eyes on the middle dot. The three dots around it never change, but many people stop seeing them for a few seconds at a time. This is motion-induced blindness.\n\nSources:\nBonneh, Cooperman & Sagi (2001), \"Motion-induced blindness in normal observers\", Nature: https://ideas.repec.org/a/nat/nature/v411y2001i6839d10.1038_35081073.html\nBonneh et al. (2014), PLOS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC3962462/\nResearchers still debate why it happens.\n\nHow many dots did you lose?\n\nThe voice in this video is AI-generated.\n\n#opticalillusion #brain #learning",
+  "video_file": "https://raw.githubusercontent.com/Dolmer1/unrot-shorts/main/videos/2026-12-29-draw-a-bicycle.mp4",
+  "source": "https://www.liverpool.ac.uk/~rlawson/cycleweb2.html",
+  "description": "In one experiment, 44% of 64 people who don't cycle drew the chain wrong, almost always by running it around both wheels. A hint about how bikes work didn't help. Looking at a real bike did.\n\nSource: Lawson (2006), \"The science of cycology\", Memory & Cognition\nhttps://www.liverpool.ac.uk/~rlawson/cycleweb2.html\n\nNext one: how does a zipper work? Explain it in the comments.\n\nThe voice in this video is AI-generated.\n\n#psychology #learning #challenge",
   "tags": [
-   "optical illusion",
-   "motion induced blindness",
-   "brain",
-   "vision",
+   "draw a bicycle",
+   "psychology",
    "learning",
+   "challenge",
+   "illusion of explanatory depth",
    "unrot your brain"
   ],
-  "instagram_caption": "Stare at the middle dot. Don't look away. 👁️\n\nThe three dots around it never change, but many people stop seeing them.\nIt's called motion-induced blindness, and scientists still debate why it happens.\nOne idea: the movement and the dots compete, and the dots lose.\n\nHow many dots did you lose? 👇\n\nSource: Bonneh, Cooperman & Sagi (2001), Nature\nVoice is AI-generated.\n\n#opticalillusion #brainfacts #vision #unrotyourbrain",
-  "script": "Stare at the middle dot. The three dots around it never change, but you're about to stop seeing them. Keep staring. Lost one yet? Don't chase it. Now look straight at them. They never left. It's called motion-induced blindness, reported in the journal Nature in 2001. Scientists still debate why. One idea: the movement and the dots compete, and the dots lose. Missed it? Try again, eyes locked on the middle. How many dots did you lose?"
+  "instagram_caption": "Before you scroll, draw a bicycle. Where does the chain go? 🚲\n\nIn one study, 44% of people who don't cycle got it wrong.\nA hint about how bikes work didn't help. Looking at a real bike did.\nSeeing something every day isn't the same as understanding it.\n\nDid you pick A, B or C? 👇\n\nSource: Lawson (2006), Memory & Cognition\nVoice is AI-generated.\n\n#psychology #brainfacts #challenge #unrotyourbrain",
+  "script": "Before you scroll, draw a bicycle. Where does the chain go? Is it A, B, or C? If you looped it around both wheels, you've built a bike that can't steer. In one study, people who don't cycle had to draw one. 44% got the chain wrong. The answer is B. From the pedals to the back wheel. A hint about how bikes work didn't help. Looking at a real bike did. Seeing something every day isn't the same as understanding it. Next one: how does a zipper work? Explain it out loud."
  },
  {
   "idea_row_starts": "What taking photos does to your memory",
@@ -115,28 +114,5 @@
   ],
   "instagram_caption": "Are teenagers just lazy in the morning? 🔔\n\nSeattle moved high school from 7:50 to 8:45.\nBedtimes barely moved. Teens slept in instead: a median of 34 more minutes on school nights.\nNot lazy. Just running on a different clock.\n\nWhat time did your school start? 👇\n\nSource: Dunster et al. (2018), Science Advances\nVoice is AI-generated.\n\n#sleep #school #teenagers #unrotyourbrain",
   "script": "Are teenagers just lazy in the morning? One city moved the school bell, and researchers checked. In 2016, Seattle's high schools went from a 7:50 start to 8:45. You'd expect teenagers to just stay up later, right? So students wore activity trackers on their wrists, before and after. Bedtimes barely moved. They slept in instead. 34 more minutes, on a typical school night. Why? Puberty shifts the body clock. One of the researchers said: asking a teenager to be alert at 7:30 is like asking an adult at 5:30. So, not lazy. Just running on a different clock. What time did your school start? And was it too early?"
- },
- {
-  "idea_row_starts": "Ask viewers to draw a bicycle from memory",
-  "title": "Can You Draw a Bicycle? 44% Got the Chain Wrong",
-  "topic": "Illusion of understanding",
-  "hook": "Before you scroll, draw a bicycle. Where does the chain go?",
-  "hook_type": "The Question",
-  "hook_score": 55,
-  "length": 33,
-  "post_date": "3 Jan 2027",
-  "video_file": "https://raw.githubusercontent.com/Dolmer1/unrot-shorts/main/videos/2027-01-03-draw-a-bicycle.mp4",
-  "source": "https://www.liverpool.ac.uk/~rlawson/cycleweb2.html",
-  "description": "In one experiment, 44% of 64 people who don't cycle drew the chain wrong, almost always by running it around both wheels. A hint about how bikes work didn't help. Looking at a real bike did.\n\nSource: Lawson (2006), \"The science of cycology\", Memory & Cognition\nhttps://www.liverpool.ac.uk/~rlawson/cycleweb2.html\n\nNext one: how does a zipper work? Explain it in the comments.\n\nThe voice in this video is AI-generated.\n\n#psychology #learning #challenge",
-  "tags": [
-   "draw a bicycle",
-   "psychology",
-   "learning",
-   "challenge",
-   "illusion of explanatory depth",
-   "unrot your brain"
-  ],
-  "instagram_caption": "Before you scroll, draw a bicycle. Where does the chain go? 🚲\n\nIn one study, 44% of people who don't cycle got it wrong.\nA hint about how bikes work didn't help. Looking at a real bike did.\nSeeing something every day isn't the same as understanding it.\n\nDid you pick A, B or C? 👇\n\nSource: Lawson (2006), Memory & Cognition\nVoice is AI-generated.\n\n#psychology #brainfacts #challenge #unrotyourbrain",
-  "script": "Before you scroll, draw a bicycle. Where does the chain go? Is it A, B, or C? If you looped it around both wheels, you've built a bike that can't steer. In one study, people who don't cycle had to draw one. 44% got the chain wrong. The answer is B. From the pedals to the back wheel. A hint about how bikes work didn't help. Looking at a real bike did. Seeing something every day isn't the same as understanding it. Next one: how does a zipper work? Explain it out loud."
  }
 ]
