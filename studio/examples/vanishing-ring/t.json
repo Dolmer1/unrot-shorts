@@ -1,0 +1,77 @@
+{
+"lines": [
+{
+"sc": 0,
+"s": 0.05,
+"e": 1.222,
+"cap": "Stare at the white dot."
+},
+{
+"sc": 0,
+"s": 1.422,
+"e": 4.721,
+"cap": "This ring never changes, but you're about to stop seeing it."
+},
+{
+"sc": 1,
+"s": 5.171,
+"e": 6.603,
+"cap": "Keep your eyes on the dot."
+},
+{
+"sc": 1,
+"s": 8.903,
+"e": 10.893,
+"cap": "The ring is still there. I promise."
+},
+{
+"sc": 1,
+"s": 13.293,
+"e": 14.133,
+"cap": "Fading yet?"
+},
+{
+"sc": 2,
+"s": 16.133,
+"e": 17.46,
+"cap": "Now look straight at the ring."
+},
+{
+"sc": 2,
+"s": 17.96,
+"e": 19.304,
+"cap": "It's back. It never left."
+},
+{
+"sc": 3,
+"s": 19.704,
+"e": 24.17,
+"cap": "This is called Troxler fading. It was first described in 1804."
+},
+{
+"sc": 4,
+"s": 24.52,
+"e": 28.971,
+"cap": "When a picture stays still, your visual system adapts, and stops noticing it."
+},
+{
+"sc": 4,
+"s": 29.271,
+"e": 32.122,
+"cap": "Tiny eye movements are thought to help bring it back."
+},
+{
+"sc": 5,
+"s": 32.522,
+"e": 35.206,
+"cap": "Try again, and count the seconds until it goes."
+},
+{
+"sc": 5,
+"s": 35.456,
+"e": 36.398,
+"cap": "What's your number?"
+}
+],
+"dur": 36.998
+}

@@ -1,0 +1,13 @@
+{"music":{"bpm":118,"key":2,"prog":1,"style":"calm","seed":12},
+"lines":[
+{"sc":0,"say":"Don't write \"stop scrolling\" as your resolution before you compare these:","gap":0.12},
+{"sc":0,"say":"forty-seven percent versus fifty-nine percent.","cap":"47% versus 59%.","gap":0.4},
+{"sc":1,"say":"Researchers in Sweden followed about a thousand people and their New Year's resolutions.","gap":0.35},
+{"sc":2,"say":"When the goal was to avoid something, forty-seven percent said they succeeded.","cap":"When the goal was to avoid something, 47% said they succeeded.","gap":0.3},
+{"sc":2,"say":"When the goal was to do something? Fifty-nine percent.","cap":"When the goal was to do something? 59%.","gap":0.4},
+{"sc":3,"say":"That's a link, not proof. But rewriting yours is free.","gap":0.4},
+{"sc":4,"say":"Stop scrolling in bed... becomes: read ten pages in bed.","cap":"Stop scrolling in bed becomes: read 10 pages in bed.","gap":0.35},
+{"sc":4,"say":"Stop staying up late... becomes: lights out at eleven.","cap":"Stop staying up late becomes: lights out at 11.","gap":0.4},
+{"sc":5,"say":"One tells you what not to do. The other tells you what to do next.","gap":0.4},
+{"sc":6,"say":"So, what's yours? Write it as something you will do.","gap":0.55}],
+"cues":[[0,"write","scribble"],[1,"47%","pop"],[1,"59%.","boom",0.8],[1,"59%.","ding",0.5],[2,"thousand","pop"],[3,"47%","pop"],[4,"59%.","ding",0.6],[4,"59%.","boom",0.6],[5,"not","buzz",0.8],[5,"free.","ding",0.5],[6,"becomes","scribble"],[6,"read","pop"],[7,"becomes","scribble"],[7,"lights","pop2"],[8,"not","buzz",0.6],[8,"next.","pop3"],[9,"Write","scribble"]]}

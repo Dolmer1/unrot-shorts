@@ -1,0 +1,65 @@
+{
+"lines": [
+{
+"sc": 0,
+"s": 0.05,
+"e": 4.321,
+"cap": "Don't write \"stop scrolling\" as your resolution before you compare these:"
+},
+{
+"sc": 0,
+"s": 4.441,
+"e": 7.213,
+"cap": "47% versus 59%."
+},
+{
+"sc": 1,
+"s": 7.613,
+"e": 13.025,
+"cap": "Researchers in Sweden followed about a thousand people and their New Year's resolutions."
+},
+{
+"sc": 2,
+"s": 13.375,
+"e": 17.775,
+"cap": "When the goal was to avoid something, 47% said they succeeded."
+},
+{
+"sc": 2,
+"s": 18.075,
+"e": 21.095,
+"cap": "When the goal was to do something? 59%."
+},
+{
+"sc": 3,
+"s": 21.495,
+"e": 24.606,
+"cap": "That's a link, not proof. But rewriting yours is free."
+},
+{
+"sc": 4,
+"s": 25.006,
+"e": 28.959,
+"cap": "Stop scrolling in bed becomes: read 10 pages in bed."
+},
+{
+"sc": 4,
+"s": 29.309,
+"e": 32.689,
+"cap": "Stop staying up late becomes: lights out at 11."
+},
+{
+"sc": 5,
+"s": 33.089,
+"e": 37.101,
+"cap": "One tells you what not to do. The other tells you what to do next."
+},
+{
+"sc": 6,
+"s": 37.501,
+"e": 40.376,
+"cap": "So, what's yours? Write it as something you will do."
+}
+],
+"dur": 40.926
+}

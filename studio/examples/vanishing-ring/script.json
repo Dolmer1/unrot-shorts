@@ -1,0 +1,15 @@
+{"music":{"bpm":96,"key":-2,"prog":2,"style":"calm","seed":9,"still":[0,3,2.0]},
+"lines":[
+{"sc":0,"say":"Stare at the white dot.","gap":0.2},
+{"sc":0,"say":"This ring never changes, but you're about to stop seeing it.","gap":0.45},
+{"sc":1,"say":"Keep your eyes on the dot.","gap":2.3},
+{"sc":1,"say":"The ring is still there. I promise.","gap":2.4},
+{"sc":1,"say":"Fading yet?","gap":2.0},
+{"sc":2,"say":"Now look straight at the ring.","gap":0.5},
+{"sc":2,"say":"It's back. It never left.","gap":0.4},
+{"sc":3,"say":"This is called Troxler fading. It was first described in eighteen oh four.","cap":"This is called Troxler fading. It was first described in 1804.","gap":0.35},
+{"sc":4,"say":"When a picture stays still, your visual system adapts, and stops noticing it.","gap":0.3},
+{"sc":4,"say":"Tiny eye movements are thought to help bring it back.","gap":0.4},
+{"sc":5,"say":"Try again, and count the seconds until it goes.","gap":0.25},
+{"sc":5,"say":"What's your number?","gap":0.6}],
+"cues":[[0,0.05,"ding",0.5],[5,0.0,"boom",0.6],[6,0.0,"ding",0.6],[7,"1804","pop"],[8,"adapts","low"],[9,0.1,"pop"],[9,"back.","ding",0.5],[11,0.05,"pop2"]]}
