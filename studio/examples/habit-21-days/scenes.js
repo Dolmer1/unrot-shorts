@@ -1,0 +1,28 @@
+function surg(X,Y,s,t,o={}){HE(X,Y,s,t,o);at(X,Y-lift(t)*s+8*s,s,o.lean||0,()=>{const l=(o.look||0)*8;box(-62+l,-138,124,66,24,'#3d8bff');line([[-60+l,-122],[-96,-150]],'#3d8bff',7);line([[60+l,-122],[96,-150]],'#3d8bff',7);line([[-34+l,-116],[34+l,-116]],Y2,5);line([[-34+l,-98],[34+l,-98]],Y2,5);circ(0,-262,34,'#fff');circ(0,-262,20,B2)})}
+function plaster(X,Y,s,t){at(X,Y-lift(t)*s+8*s,s,0,()=>{x.save();x.translate(0,-128);x.rotate(-.12);box(-40,-15,80,30,14,'#fff');for(const d of[-8,8])circ(d,0,3,B2);x.restore()})}
+function cells(n,Y,k21,k66){const c=11,w=78;for(let q=0;q<n;q++){const X=510-(c-1)/2*w+(q%c)*w,y=Y+Math.floor(q/c)*w,a=q<21?k21*21>q:(k66*45>q-21);box(X-34,y-34,68,68,14,a?(q<21?B2:HI):CARD);if(a)txt(q+1,X,y,30,q<21?INK:'#fff')}}
+function scene(i,t){const s=t-B[i];
+if(i==0){const p=W(0,'plastic')-.05,n=W(0,'not')-.05,h=t<p;x.translate(shake(t,p,14),0);
+ if(h){txt('21',510,430,360,TXT);txt('DAYS?',510,660,170,HI)}else{txt('21 DAYS?',510,310,130,TXT);txt('A SURGEON',510,450,110,HI,'center',pop(t,p));if(t>n){pill('NOT A HABIT STUDY',510,590,58,'#fff',pop(t,n),INK,-.03)}}
+ floor();ME(270,FL,1.15,t,{look:h?0:1,mood:h?'ok':'down',arms:h?[[-40,-80],[40,-80]]:[[-40,50],[50,-40]]});if(!h){const k=pop(t,p,.3);surg(760,FL+(1-k)*500,1.25,t,{look:-1,mood:'ok',arms:[[-70,-50],[40,50]]})}}
+else if(i==1){const b=st(2)-.05,m=W(1,'patients')-.05,d=W(1,'21')-.05;
+ if(t<m){txt('1960',510,340,220,HI,'center',pop(t,W(1,'1960')-.05));at(510,740,pop(t,B[1]),Math.sin(t*3)*.03,()=>{box(-190,-240,380,480,16,B2);box(-172,-240,372,470,12,'#fff');box(-172,-240,34,470,6,HI);txt('A SELF-HELP',20,-90,42,INK);txt('BOOK',20,-20,80,INK);line([[-70,60],[120,60]],HI,12)});floor();surg(230,FL,.8,t,{look:.6});ME(820,FL,.8,t,{look:-.6})}
+ else if(t<b){const k=Math.max(1,Math.round(21*sl(t,d-.5,1.6)));txt('DAY '+k,510,330,180,TXT);txt('NEW FACE, WHO DIS?',510,470,62,HI,'center',pop(t,W(1,'used')));
+  box(560,600,330,520,160,'#5a5c66');box(582,622,286,476,140,'#a9c9ff');x.save();x.beginPath();x.roundRect(582,622,286,476,140);x.clip();ME(725,1090,1.05,t,{look:-.6,mood:t>d?'happy':'down'});plaster(725,1090,1.05,t);x.restore();line([[725,1120],[725,FL]],'#5a5c66',26);
+  floor();ME(290,FL,1.1,t,{look:1,mood:t>d?'happy':'down',arms:[[-40,50],[60,-30]]});plaster(290,FL,1.1,t)}
+ else{const q=W(2,'Not')-.05;txt("THAT'S NOSES",510,340,108,TXT);txt('NOT HABITS',510,480,130,HI,'center',pop(t,q));floor();surg(290,FL,1.2,t,{look:.8,mood:t>q?'down':'ok'});if(t<q){}else cross(290,760,70,sl(t,q,.3),26);ME(750,FL,1.2,t,{look:-.8,mood:'smug',arms:[[-90,-40],[40,50]]})}}
+else if(i==2){const a=W(3,'66')-.1,n=t<a?Math.round(21*sl(t,B[2]+.3,1.6)):Math.round(21+45*sl(t,a,.8));txt(n+' DAYS',510,330,170,t<a?TXT:HI);txt('THE TYPICAL TIME',510,460,72,TXT,'center',pop(t,W(3,'typical')));cells(66,590,sl(t,B[2]+.3,1.6),sl(t,a,.8));
+ line([[90,1080],[930,1080]],FLO,6);src('Median, from a study of 96 people. Lally et al. 2010',1145);src('A 2024 review of 20 studies also points to about two months',1195)}
+else if(i==3){const a=W(4,'18')-.05,b=W(4,'254')-.05;txt('HUGE RANGE',510,320,130,TXT);const S0=100,U=(920-100)/254,Y=720;line([[S0,Y],[920,Y]],VIO,40);const e=t<a?0:t<b?18:lerp(18,254,sl(t,b,.6));if(e)line([[S0,Y],[S0+e*U,Y]],HI,40);
+ const mk=(v,k,l,yo,c,dx=0)=>at(S0+v*U,Y,k,0,()=>{line([[0,0],[0,yo*.55]],c,8);circ(0,0,26,'#fff');txt(v,dx,yo,100,c);txt(l,0,yo+(yo<0?-88:88),44,TXT)});
+ mk(18,pop(t,a),'FAST',-150,HI);mk(66,pop(t,B[3]+.2),'TYPICAL',170,B2);mk(254,pop(t,b+.3),'',-150,HI,-60);
+ floor();ME(170+e*1.9,FL,.8,t,{look:1,mood:t<b?'ok':'down'});HE(870,FL,.8,t,{look:-1,mood:'smug'});src('Days until the habit felt automatic')}
+else if(i==4){const a=W(5,'22')-.05,f=W(5,'failing')-.25,e=W(5,'early')-.1;fit(t<f?'DAY 22':t<e?'NOT FAILING':'EARLY',510,340,190,860,t<e?TXT:HI,t<f?pop(t,B[4]):t<e?pop(t,f):pop(t,e));
+ const P=u=>[110+u*800,1200-520*io(u)];x.beginPath();x.moveTo(70,FL+4);for(let q=0;q<=40;q++)x.lineTo(...P(q/40));x.lineTo(950,680);x.lineTo(950,FL+4);x.closePath();x.fillStyle=CARD;x.fill();const l=[];for(let q=0;q<=40;q++)l.push(P(q/40));line(l,'#5a5c66',10);const u=.333*sl(t,B[4],1.2)+.03*Math.sin(t*5)*(t<f?1:0),l2=[];for(let q=0;q<=20;q++)l2.push(P(u*q/20));line(l2,HI,14);
+ const g=P(1);line([[g[0],g[1]],[g[0],g[1]-150]],'#fff',10);x.beginPath();x.moveTo(g[0],g[1]-150);x.lineTo(g[0]-130,g[1]-110);x.lineTo(g[0],g[1]-70);x.fillStyle=HI;x.fill();txt('66',g[0]-160,g[1]-108,60,TXT,'right');
+ const p=P(u);ME(p[0],p[1],.95,t,{look:.8,mood:t<f?'down':'happy',lean:-.08,arms:t<f?[[-20,60],[60,20]]:[[-40,-100],[40,-100]]})}
+else if(i==5){const n=W(6,'no')-.05;txt('MISSED ONE?',510,320,116,TXT);txt('KEEP GOING',510,450,122,HI,'center',pop(t,n));
+ for(let q=0;q<14;q++){const X=126+(q%7)*128,Y=640+Math.floor(q/7)*150,miss=q==4,k=q<5?1:pop(t,n+.05+(q-5)*.07);box(X-54,Y-54,108,108,22,CARD);if(miss){cross(X,Y,26,pop(t,B[5]+.15),14)}else if(k>0)at(X,Y,k,0,()=>{box(-54,-54,108,108,22,HI);line([[-24,2],[-6,22],[28,-20]],'#fff',14)})}
+ floor();ME(300,FL,1,t,{look:t<n?.2:.6,mood:t<n?'down':'happy',arms:t<n?null:[[-40,-100],[40,-100]]});HE(740,FL,1,t,{look:-.6,mood:t<n?'smug':'ok'});src('Missing one opportunity did not materially affect the process')}
+else{const b=W(7,'one')-.05,c=W(7,'What')-.05;at(510,640,1,Math.sin(t*3)*.02,()=>{box(-300,-330,600,620,48,'#fff');box(-300,-330,600,140,48,HI);box(-300,-240,600,50,0,HI);txt('DAY',0,-258,90,'#fff');txt(t<b?'?':'1',0,55,400,INK,'center',t<b?1:pop(t,b))});if(t>c)pill('STARTING: ?',510,1110,50,HI,pop(t,c),'#fff');
+ floor();ME(170,FL,.95,t,{look:.6,mood:'happy',arms:[[-30,-100],[40,-100]]});HE(850,FL,.95,t,{look:-.6,mood:'happy',arms:[[-40,-100],[30,-100]]})}}

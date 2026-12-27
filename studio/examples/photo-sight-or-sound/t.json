@@ -1,0 +1,65 @@
+{
+"lines": [
+{
+"sc": 0,
+"s": 0.05,
+"e": 4.489,
+"cap": "Before you photograph the fireworks tonight, choose: the sight or the sound?"
+},
+{
+"sc": 1,
+"s": 4.939,
+"e": 9.091,
+"cap": "Almost 300 people walked through a museum with an audio guide."
+},
+{
+"sc": 1,
+"s": 9.341,
+"e": 12.133,
+"cap": "Some of them took photos. Some had no camera."
+},
+{
+"sc": 2,
+"s": 12.483,
+"e": 15.292,
+"cap": "The photographers recognized more of what they saw."
+},
+{
+"sc": 2,
+"s": 15.542,
+"e": 17.555,
+"cap": "But they remembered less of what they heard."
+},
+{
+"sc": 3,
+"s": 17.955,
+"e": 20.603,
+"cap": "And that's without ever looking at the photos again."
+},
+{
+"sc": 4,
+"s": 21.003,
+"e": 27.018,
+"cap": "The researchers think it's attention. Hunting for a shot pulls it to your eyes, and away from your ears."
+},
+{
+"sc": 5,
+"s": 27.418,
+"e": 29.244,
+"cap": "That was a museum, not midnight."
+},
+{
+"sc": 5,
+"s": 29.494,
+"e": 33.591,
+"cap": "But tonight, try this. Take one photo. Then pocket the phone, and listen."
+},
+{
+"sc": 6,
+"s": 34.491,
+"e": 37.646,
+"cap": "So, which one are you keeping? The sight or the sound?"
+}
+],
+"dur": 38.146
+}

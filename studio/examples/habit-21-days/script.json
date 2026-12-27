@@ -1,0 +1,11 @@
+{"music":{"bpm":124,"key":-2,"prog":0,"style":"drive","seed":33,"drop":4},
+"lines":[
+{"sc":0,"say":"Habits take twenty-one days? That number came from a plastic surgeon, not a habit study.","cap":"Habits take 21 days? That number came from a plastic surgeon, not a habit study.","gap":0.4},
+{"sc":1,"say":"In a nineteen sixty book, he wrote that patients needed about twenty-one days to get used to their new look.","cap":"In a 1960 book, he wrote that patients needed about 21 days to get used to their new look.","gap":0.3},
+{"sc":1,"say":"That's noses. Not habits.","gap":0.45},
+{"sc":2,"say":"When researchers timed real habits, the typical time was sixty-six days.","cap":"When researchers timed real habits, the typical time was 66 days.","gap":0.35},
+{"sc":3,"say":"And the range was huge. From eighteen days, to two hundred and fifty-four.","cap":"And the range was huge. From 18 days to 254.","gap":0.4},
+{"sc":4,"say":"So if it still feels hard on day twenty-two, you're not failing. You're early.","cap":"So if it still feels hard on day 22, you're not failing. You're early.","gap":0.4},
+{"sc":5,"say":"Miss a day? In that study, one miss made no real difference.","gap":0.4},
+{"sc":6,"say":"Today is day one. What are you starting?","gap":0.6}],
+"cues":[[0,"21","boom",0.7],[0,"plastic","pop"],[0,"not","buzz",0.7],[1,"1960","pop"],[1,"21","pop2"],[2,"noses.","pop3"],[2,"Not","buzz",0.8],[3,"66","boom",0.9],[3,"66","ding",0.5],[4,"18","pop"],[4,"254.","ding",0.6],[5,"22,","low"],[5,"failing.","pop"],[5,"early.","ding",0.7],[6,0.05,"buzz",0.5],[6,"no","ding",0.5],[7,"one.","boom",0.8],[7,"one.","ding",0.6]]}

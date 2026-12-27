@@ -1,0 +1,13 @@
+{"music":{"bpm":104,"key":3,"prog":3,"style":"calm","seed":21},
+"lines":[
+{"sc":0,"say":"Before you photograph the fireworks tonight, choose: the sight, or the sound?","cap":"Before you photograph the fireworks tonight, choose: the sight or the sound?","gap":0.45},
+{"sc":1,"say":"Almost three hundred people walked through a museum with an audio guide.","cap":"Almost 300 people walked through a museum with an audio guide.","gap":0.25},
+{"sc":1,"say":"Some of them took photos. Some had no camera.","gap":0.35},
+{"sc":2,"say":"The photographers recognized more of what they saw.","gap":0.25},
+{"sc":2,"say":"But they remembered less of what they heard.","gap":0.4},
+{"sc":3,"say":"And that's without ever looking at the photos again.","gap":0.4},
+{"sc":4,"say":"The researchers think it's attention. Hunting for a shot pulls it to your eyes, and away from your ears.","gap":0.4},
+{"sc":5,"say":"That was a museum, not midnight.","gap":0.25},
+{"sc":5,"say":"But tonight, try this. Take one photo. Then pocket the phone, and listen.","gap":0.9},
+{"sc":6,"say":"So, which one are you keeping? The sight, or the sound?","cap":"So, which one are you keeping? The sight or the sound?","gap":0.5}],
+"cues":[[0,0.0,"firework",0.9],[0,"tonight,","firework",0.7],[0,"sight","pop"],[0,"sound?","pop2"],[2,"took","click"],[3,"more","ding",0.6],[4,"less","low"],[5,"photos","buzz",0.6],[6,"attention.","pop"],[6,"eyes,","pop2"],[6,"ears.","low"],[7,"not","firework",0.7],[8,"one","click",1.3],[8,"pocket","whoosh"],[8,"listen.","firework",1.0],[9,"sight","pop"],[9,"sound?","pop2"]]}

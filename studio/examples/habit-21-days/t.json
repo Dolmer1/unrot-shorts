@@ -1,0 +1,53 @@
+{
+"lines": [
+{
+"sc": 0,
+"s": 0.05,
+"e": 5.504,
+"cap": "Habits take 21 days? That number came from a plastic surgeon, not a habit study."
+},
+{
+"sc": 1,
+"s": 5.904,
+"e": 11.938,
+"cap": "In a 1960 book, he wrote that patients needed about 21 days to get used to their new look."
+},
+{
+"sc": 1,
+"s": 12.238,
+"e": 13.814,
+"cap": "That's noses. Not habits."
+},
+{
+"sc": 2,
+"s": 14.264,
+"e": 18.712,
+"cap": "When researchers timed real habits, the typical time was 66 days."
+},
+{
+"sc": 3,
+"s": 19.062,
+"e": 23.452,
+"cap": "And the range was huge. From 18 days to 254."
+},
+{
+"sc": 4,
+"s": 23.852,
+"e": 28.062,
+"cap": "So if it still feels hard on day 22, you're not failing. You're early."
+},
+{
+"sc": 5,
+"s": 28.462,
+"e": 32.283,
+"cap": "Miss a day? In that study, one miss made no real difference."
+},
+{
+"sc": 6,
+"s": 32.683,
+"e": 34.95,
+"cap": "Today is day one. What are you starting?"
+}
+],
+"dur": 35.55
+}

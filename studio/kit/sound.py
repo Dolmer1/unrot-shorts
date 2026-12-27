@@ -81,7 +81,7 @@ def wt(i,w):
 for c in S.get('cues',[]):add(fx,wt(c[0],c[1]),FX[c[2]]()*(c[3] if len(c)>3 else 1))
 sr,vo=wavfile.read('voice.wav');vo=vo/32768;vo=np.interp(np.arange(n)/SR,np.arange(len(vo))/sr,vo)
 env=sosfilt(butter(1,6,fs=SR,output='sos'),np.abs(vo));duck=1-.62*np.clip(env/.05,0,1);sp=np.abs(vo)>.02
-rest=bs*.22*(.35+.65*duck)+(mel+dr)*.22*duck+fx*.22*(.4+.6*duck);db=lambda z:20*np.log10(np.sqrt(np.mean(z[sp]**2)))
+rest=bs*(.15 if sty=='drive' else .22)*(.35+.65*duck)+(mel+dr)*.22*duck+fx*.22*(.4+.6*duck);db=lambda z:20*np.log10(np.sqrt(np.mean(z[sp]**2)))
 hp=lambda z:sosfilt(butter(2,150,"high",fs=SR,output="sos"),z)
 print("voice over the rest while speaking, dB:",round(db(vo)-db(rest),1),"above 150 Hz:",round(db(hp(vo))-db(hp(rest)),1))
 o=vo+rest;o*=np.clip((D['dur']-np.arange(n)/SR)/.12,0,1);o=np.tanh(o*.7);o*=.9/np.abs(o).max()
